@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Estabeed Design: latest files</title>
+<style>
+:root{color-scheme:light dark}
+body{font:18px/1.5 system-ui,sans-serif;max-width:34rem;margin:15vh auto;padding:0 1.5rem}
+a{display:block;padding:.75rem 0;color:inherit}
+</style>
+<script>
+// Old links open the latest version of the same document.
+(function () {
+  var p = decodeURIComponent(location.pathname).toLowerCase();
+  if (p.slice(-4) !== ".pdf") return;
+  var base = "/files/Estabeed%20Design%20-%20";
+  var here = location.pathname;
+  var to = p.indexOf("resume") > -1 ? base + "Resume.pdf" : p.indexOf("selected") > -1 ? base + "Selected%20Work.pdf" : "";
+  if (to && to !== here) location.replace(to);
+})();
+</script>
+</head>
+<body>
+<h1>This file has a newer version</h1>
+<p>The latest documents by David Esteban, product designer in London:</p>
+<a href="/files/Estabeed%20Design%20-%20Resume.pdf">Resume (PDF)</a>
+<a href="/files/Estabeed%20Design%20-%20Selected%20Work.pdf">Selected Work (PDF)</a>
+<a href="https://estabeed.design">estabeed.design</a>
+</body>
+</html>
